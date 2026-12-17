@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Калькулятор стоимости заказа</title>
+</head>
+<body>
+    <h2>Калькулятор стоимости заказа</h2>
+
+    <p>
+        <label for="product">Выберите товар:</label><br>
+        <select id="product">
+            <option value="120">Ручка — 120 руб.</option>
+            <option value="250">Тетрадь — 250 руб.</option>
+            <option value="900">Рюкзак — 900 руб.</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="quantity">Количество:</label><br>
+        <input type="text" id="quantity">
+    </p>
+
+    <p>
+        <button type="button" id="calc">Подсчитать стоимость</button>
+    </p>
+
+    <p id="result"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
